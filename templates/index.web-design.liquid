@@ -198,8 +198,8 @@
                             <!-- 1st article -->
                             <article class="flex flex-col h-full border p-2 hover:bg-primary/5 group {% if forloop.index0 < 2 %} bg-primary/5 {% endif %}">
                                 <header>
-                                    <a class="block" href="{{ item.path }}"></a>
-                                        <figure class="relative {% if forloop.index == 3 or forloop.index == 4 or forloop.index == 9 or forloop.index == 10 %} h-64 {% else %} h-0 pb-9/16 {% endif %}">
+                                    <a class="block" href="{{ item.path }}">
+                                        <figure class="relative {% if forloop.index == 3 or forloop.index == 4 or forloop.index == 9 or forloop.index == 10 %} h-64 {% else %} h-48 {% endif %}">
                                             <img class="object-cover absolute inset-0 w-full h-full duration-500 transform hover:scale-90" src="{{ item.settings.thumb_image_url | default: site.settings.default_thumb_url }}" width="352" height="198" alt="{{ item.link_text }}" />
                                         </figure>
                                     </a>
